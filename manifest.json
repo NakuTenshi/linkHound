@@ -1,17 +1,18 @@
+
 {
     "name": "domHound",
-    "version": "1.1.1",
-    "description": "A browser extension for extracting links",
+    "version": "1.4",
+    "description": "A browser extension for extracting params/domains/js/urls in js/files/other routes from DOM",
     "manifest_version": 3,
     "permissions": ["scripting", "activeTab"],
-    "author": "NakuTenshi (https://github.com/nakutenshi",
+    "author": "NakuTenshi (https://github.com/nakutenshi)",
     "icons": {
-    "16": "icons/domHound.png",
-    "32": "icons/domHound.png",
-    "48": "icons/domHound.png",
-    "128": "icons/domHound.png"
+        "16": "icons/domHound.png",
+        "32": "icons/domHound.png",
+        "48": "icons/domHound.png",
+        "128": "icons/domHound.png"
     },
-    "action":{
+    "action": {
         "default_popup": "index.html",
         "default_icon": {
             "16": "icons/domHound.png",
@@ -19,5 +20,10 @@
             "48": "icons/domHound.png"
         },
         "default_title": "domHound"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "nakutenshii@gmail.com"
+        }
     }
 }

@@ -2,10 +2,17 @@
 
 <div align="center">
   <img src="icons/domHound.png" alt="domHound Logo" width="200" height="250"/>
-  <p>domHound: A Chrome extension that extracts, parameters, js urls, links from web pages for fast recon</p>
+  <p>domHound: A Browser extension that extracts, parameters, js urls, urls from js ,domains ,links from web pages for fast recon</p>
 </div>
 
 ---
+
+<div align="center">
+  <img src="icons/examples/example1.png" alt="domHound Logo" width="" height="300"/>
+  <img src="icons/examples/example2.png" alt="domHound Logo" width="" height="300"/>
+  <img src="icons/examples/example3.png" alt="domHound Logo" width="" height="300"/>
+
+</div>
 
 domHound is a lightweight Chrome extension for security researchers and recon-hunters that extracts and collects links and parameters from web pages with speed and precision. It filters out noise (non-URL strings)
 
@@ -16,8 +23,10 @@ domHound is a lightweight Chrome extension for security researchers and recon-hu
 ## Key features
 
 * Fast extraction from the current tab and selected page elements.
+* creating quary string with finded parameters (you can give keyword as value for paramters)
+* extract domains/js files from DOM page
 * Filters out non-URL strings and deduplicates results automatically.
-* Lightweight popup UI and an options panel for custom filters and presets.
+* modern and Lightweight popup UI.
 
 ---
 
@@ -34,7 +43,7 @@ cd domHound
 
 2. Open Chrome/Edge (Chromium) and go to `chrome://extensions/`.
 3. Enable **Developer mode** (top-right).
-4. Click **Load unpacked** and select the `domHound` folder (the repo root or `dist/` if you build first).
+4. Click **Load unpacked** and select the `domHound` folder .
 5. The domHound icon should appear in the toolbar — pin it for quick access.
 
 

@@ -13,41 +13,75 @@
       <div id="brand">domHound</div>
       <button id="Hound" class="btn">Hound</button>
     </div>
+    
+    
 
     <main class="content">
-
+      <!-- parmas -->
       <section class="card">
-        <div class="card-head">
+        <div class="card-head" id="params-head-div">
           <h4>Params <span class="tag param" id="params-badge">0</span></h4>
           <div class="notification param"><h4>copyed</h4></div>
+          <div id="switch-div">
+            <input type="text" id="keyword-hook-input" placeholder="naku">
+            <label class="switch">
+              <input type="checkbox" id="param_quary_mode_switch" onchange="changeParamMode()">
+              <span class="slider"></span>
+            </label>
+          </div>
           <button class="copy-button param">copy</button>
         </div>
-        
         <div class="list" id="param-list">
           <ul id="param-items"></ul>
         </div>
       </section>
-
-
+      
+      <!-- all domains -->
+      <section class="card">
+        <div class="card-head">
+          <h4>Domains <span class="tag domains" id="domains-badge">0</span></h4>
+          <div class="notification domains"><h4>copyed</h4></div>
+          <button class="copy-button domains">copy</button>
+        </div>
+        <div class="list" id="domains-list">
+          <ul id="domain-items"></ul>
+        </div>
+      </section>
+      
+      <!-- js files -->
       <section class="card">
         <div class="card-head">
           <h4>JS files <span class="tag js" id="js-badge">0</span></h4>
           <div class="notification js"><h4>copyed</h4></div>
           <button class="copy-button js">copy</button>
         </div>
-        
         <div class="list" id="js-list">
           <ul id="js-items"></ul>
         </div>
       </section>
 
+
+      <!-- urls in js files -->
+      <section class="card">
+        <div class="card-head">
+          <h4>Urls In JS files <span class="tag url-in-js" id="url-in-js-badge">0</span></h4>
+          <div class="notification url-in-js"><h4>copyed</h4></div>
+          <button class="copy-button url-in-js">copy</button>
+        </div>
+        <div class="list" id="js-list">
+          <ul id="url-in-js-items"></ul>
+        </div>
+      </section>
+    <!-- background:rgba(250, 201, 96, 0.06);
+    color:#fccd68; -->
+
+      <!-- all resourses -->
       <section class="card">
         <div class="card-head">
           <h4>All Links <span class="tag static" id="links-badge">0</span></h4>
           <div class="notification links"><h4>copyed</h4></div>
           <button class="copy-button link">copy</button>
         </div>
-
         <div class="list" id="all-list">
           <ul id="link-items"></ul>
         </div>
@@ -55,7 +89,7 @@
     </main>
 
     <footer class="actionbar">
-      <div class="small">domHound • v1.1.1</div>
+      <div class="small">domHound • v1.4</div>
     </footer>
   </div>
 
